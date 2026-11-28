@@ -17,7 +17,7 @@ script = ExtResource("1_k5de2")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1948540152]
 layout_mode = 1
-offset_right = 205.0
+offset_right = 600.0
 offset_bottom = 83.0
 
 [node name="Label" type="Label" parent="HBoxContainer" unique_id=1605951444]
@@ -26,6 +26,16 @@ theme = SubResource("Theme_riaxn")
 text = "VIDAS: "
 
 [node name="Vidas" type="Label" parent="HBoxContainer" unique_id=1293099442]
+layout_mode = 2
+theme = SubResource("Theme_riaxn")
+text = "0"
+
+[node name="LabelPedras" type="Label" parent="HBoxContainer" unique_id=1605951445]
+layout_mode = 2
+theme = SubResource("Theme_riaxn")
+text = "   PEDRAS: "
+
+[node name="Pedras" type="Label" parent="HBoxContainer" unique_id=1293099443]
 layout_mode = 2
 theme = SubResource("Theme_riaxn")
 text = "0"
